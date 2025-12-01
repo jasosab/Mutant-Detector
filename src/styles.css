@@ -1,0 +1,20 @@
+
+body {
+  margin:0;
+  font-family: 'Segoe UI', Roboto, Arial;
+  background: linear-gradient(135deg,#1d1f29,#3b3f51);
+  color:white;
+}
+.container-center {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.card {
+  background:#ffffff10;
+  padding:30px;
+  border-radius:12px;
+  backdrop-filter:blur(10px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}

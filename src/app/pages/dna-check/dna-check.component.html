@@ -1,0 +1,12 @@
+<h1>Detector de Mutantes</h1>
+<p>Ingresa la secuencia de ADN separada por comas:</p>
+
+<textarea [(ngModel)]="dnaText" class="input-area" rows="6"
+ placeholder="ATGCGA,CAGTGC,TTATGT,AGAAGG,CCCCTA,TCACTG"></textarea>
+
+<button class="btn" (click)="validate()">Validar ADN</button>
+
+<div *ngIf="result !== null" class="result-box" [ngClass]="result ? 'mutant' : 'human'">
+  <p *ngIf="result">Mutante ✔</p>
+  <p *ngIf="!result">Humano ✖</p>
+</div>
